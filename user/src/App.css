@@ -1,0 +1,28 @@
+.container {
+  max-width: 600px;
+  margin: auto;
+  padding: 1rem;
+  font-family: sans-serif;
+}
+
+.form {
+  margin-bottom: 1rem;
+}
+
+.form input {
+  margin-right: 0.5rem;
+}
+
+.user-list {
+  margin-top: 1rem;
+}
+
+.user-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.actions button {
+  margin-left: 0.5rem;
+}
